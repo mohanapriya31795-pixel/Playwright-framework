@@ -1,0 +1,28 @@
+[
+    {
+        "url":"https://demoqa.com/automation-practice-form",
+        "name":"john",
+        "lastname":"sharma",
+        "email":"john@gmail.com",
+        "gender":"Male",
+        "mob":"9988776655",
+        "hobbies":["Reading","Music"],
+        "picturepath":"C:/Users/SathishPc/Downloads/marvols-woman-10301274_1920.jpg",
+        "address":"maharashtra",
+        "state":"NCR",
+        "city":"Delhi"
+    },
+    {
+        "url":"https://demoqa.com/automation-practice-form",
+        "name":"smitha",
+        "lastname":"reddy",
+        "email":"smitha@gmail.com",
+        "gender":"Female",
+        "mob":"9983476655",
+        "hobbies":["Sports","Music"],
+        "picturepath":"C:/Users/SathishPc/Downloads/marvols-woman-10301274_1920.jpg",
+        "address":"Karnataka",
+        "state":"Haryana",
+        "city":"Panipat"
+    }
+] 

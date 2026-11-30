@@ -1,0 +1,22 @@
+ [
+    {
+        "email": "student",
+        "password": "Password123",
+        "validity": "valid"
+    },
+    {
+        "email": "incorrectUser",
+        "password": "Password123",
+        "validity": "invalid"
+    },
+    {
+        "email": "student",
+        "password": "incorrectPassword",
+        "validity": "invalid"
+    },
+    {
+        "email": "",
+        "password": "",
+        "validity": "invalid"
+    }
+]
